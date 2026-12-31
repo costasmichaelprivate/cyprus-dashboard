@@ -119,4 +119,4 @@
 "2026-Q1":[3.1],
 "2026-Q2":[3.4],
 "2026-Q3":[3.1]},"first":"2026-12-31","log":[],
-"id":"gdp","page":"economy","title":"Growth of the economy","unit":"% on a year earlier","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__National%20Accounts__Quarterly%20National%20Accounts/0620005E.px/","table":"0620005E","age":170,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"gdp","page":"economy","title":"Growth of the economy","unit":"% on a year earlier, seasonally adjusted","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__National%20Accounts__Quarterly%20National%20Accounts/0620005E.px/","table":"0620005E","age":170,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}

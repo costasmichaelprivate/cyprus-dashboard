@@ -203,4 +203,4 @@
 "2026-09":[-16.8],
 "2026-10":[-21.6],
 "2026-11":[-23.4]},"first":"2026-12-31","log":[],
-"id":"mood","page":"economy","title":"Consumer confidence","unit":"balance","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/ei_bsco_m/default/table?lang=en","table":"ei_bsco_m","age":62,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"mood","page":"economy","title":"Consumer confidence","unit":"balance, seasonally adjusted","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/ei_bsco_m/default/table?lang=en","table":"ei_bsco_m","age":62,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}

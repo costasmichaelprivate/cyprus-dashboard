@@ -8,7 +8,7 @@ TWIN = {'Births': 'births', 'Deaths': 'deaths', 'Population': 'citizens', 'Infla
 def licence(src):
     for k, t in (('Statistical Service', '© Republic of Cyprus, Statistical Service. Free to reuse with the source named.'), ('Eurostat', '© European Union. Free to reuse with the source named.'), ('European Central Bank', 'Free to reuse with the source named.'),
                  ('Central Bank of Cyprus', 'Free to reuse with the source named.'), ('EMSC', 'CC BY 4.0. Credit: EMSC-CSEM SeismicPortal.'), ('Meteorology', 'CC BY 4.0. First readings, not yet quality-checked.'), ('Labour Inspection', 'CC BY 4.0.'),
-                 ('Our World in Data', 'CC BY 4.0.'), ('World Bank', 'CC BY 4.0.'), ('Open-Meteo', 'CC BY 4.0. A model, not a measurement.'), ('Oil Bulletin', '© European Union. Free to reuse with the source named.'),
+                 ('Our World in Data', 'CC BY 4.0. The original publisher named by Our World in Data also has terms.'), ('World Bank', 'CC BY 4.0.'), ('Open-Meteo', 'CC BY 4.0. A model, not a measurement.'), ('Oil Bulletin', '© European Union. Free to reuse with the source named.'),
                  ('Monetary Fund', 'IMF data, World Economic Outlook. Free to reuse with the source named.'), ('UN Refugee', 'CC BY 4.0.'), ('Wikimedia', 'Public domain (CC0).')):
         if k in src: return t
     return 'No reuse terms found on the page. Quoted with the source named.'

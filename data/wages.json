@@ -94,4 +94,4 @@
 "2025-Q4":[2626,2798,2409],
 "2026-Q1":[2648,2816,2434],
 "2026-Q2":[2663,2825,2458]},"first":"2026-12-31","log":[],
-"id":"wages","page":"economy","title":"Average monthly pay","unit":"€","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Labour%20Cost%20and%20Earnings__Earnings/1110010E.px/","table":"1110010E","age":200,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"wages","page":"economy","title":"Average monthly pay, seasonally adjusted","unit":"€, seasonally adjusted","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Labour%20Cost%20and%20Earnings__Earnings/1110010E.px/","table":"1110010E","age":200,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
