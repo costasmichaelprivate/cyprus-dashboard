@@ -17,7 +17,8 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with: {ref: main}
-      - run: python3 -m venv .venv && .venv/bin/pip install -q --only-binary :all: -r requirements.txt
+      - run: |
+          python3 -m venv .venv && .venv/bin/pip install -q --only-binary :all: -r requirements.txt
       - run: .venv/bin/python test.py
       - name: Read the sources
         env: {CRON: "${{ github.event.schedule }}", EVENT: "${{ github.event_name }}"}
