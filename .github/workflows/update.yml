@@ -37,6 +37,7 @@ jobs:
         with: {path: site}
   deploy:
     needs: update
+    if: github.event.repository.private != true   # Pages needs a public repository
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions: {pages: write, id-token: write}
