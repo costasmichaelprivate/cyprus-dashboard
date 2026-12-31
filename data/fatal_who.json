@@ -1,0 +1,8 @@
+{"first":"2026-12-31","log":[],
+"read":"2026-12-31","changed":"2026-12-31","id":"fatal_who","page":"people","title":"Who died on the roads","unit":"people","source":"Cyprus Police","url":"https://www.gov.cy/police/en/documents/statistical-data/traffic-statistics/","table":"Traffic-2021-2025","due":"2027-04-30","names":["Motorcyclists","Drivers","Pedestrians","Car passengers","Cyclists","Others"],
+"pts":{
+"2021":[11,20,6,3,1,4],
+"2022":[9,10,6,4,4,4],
+"2023":[5,15,7,5,1,1],
+"2024":[10,11,10,9,1,0],
+"2025":[17,13,9,3,3,0]},"hand":true,"state":"ok","daily":false,"age":9999}

@@ -1,0 +1,8 @@
+{"first":"2026-12-31","log":[],
+"read":"2026-12-31","changed":"2026-12-31","id":"fatal","page":"people","title":"Road deaths","unit":"a year","source":"Cyprus Police","url":"https://www.gov.cy/police/en/documents/statistical-data/traffic-statistics/","table":"Traffic-2021-2025","due":"2027-04-30","names":[""],
+"pts":{
+"2021":[45],
+"2022":[37],
+"2023":[34],
+"2024":[41],
+"2025":[45]},"note":"2026: 37 deaths up to 30 December, from Philenews, which quotes the police. The police file covers only the first half of 2026 (20 deaths).","noteurl":"https://www.philenews.com/kipros/koinonia/article/1814843/","hand":true,"state":"ok","daily":false,"age":9999}

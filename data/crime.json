@@ -1,0 +1,6 @@
+{"first":"2026-12-31","log":[],
+"read":"2026-12-31","changed":"2026-12-31","id":"crime","page":"people","title":"Serious crime cases","unit":"cases a year","source":"Cyprus Police","url":"https://www.gov.cy/police/en/documents/statistical-data/criminality-statistic-data/serious-offenses-2/","table":"Serious-Crime-2023-2025","due":"2027-01-31","names":["Recorded","Solved"],
+"pts":{
+"2023":[5649,4319],
+"2024":[6014,4796],
+"2025":[6210,4915]},"note":"Domestic violence became its own category in 2024, so 2023 is not fully comparable.","hand":true,"state":"ok","daily":false,"age":9999}

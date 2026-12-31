@@ -1,0 +1,5 @@
+{"first":"2026-12-31","log":[],
+"read":"2026-12-31","changed":"2026-12-31","id":"crime_type","page":"people","title":"Serious crime by type","unit":"cases","source":"Cyprus Police","url":"https://www.gov.cy/police/en/documents/statistical-data/criminality-statistic-data/serious-offenses-2/","table":"Serious-Crime-2023-2025","due":"2027-01-31","names":["Property","Drugs","Domestic violence","Violence against women","Forgery","Damage to property","Online","Against persons","Other"],
+"pts":{
+"2024":[1910,1079,984,481,282,260,179,207,632],
+"2025":[1863,1145,1114,462,266,262,241,227,630]},"hand":true,"state":"ok","daily":false,"age":9999}

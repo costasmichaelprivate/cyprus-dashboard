@@ -1,0 +1,4 @@
+{"names":["Nicosia","Limassol","Larnaca","Paphos","Troodos","Polis","Cape Greco","Kato Pyrgos"],
+"pts":{
+"2026-12-31":[16,17.6,18,17.2,6.9,16.9,17.2,17.3]},"first":"2026-12-31","log":[],
+"id":"weather","page":"today","title":"Air temperature","unit":"°C","source":"Department of Meteorology","url":"https://www.dom.org.cy/","table":"CyDoM.xml","age":3,"daily":true,"changed":"2026-12-31","read":"2026-12-31","state":"ok","time":"13:30"}

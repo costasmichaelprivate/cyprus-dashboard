@@ -1,0 +1,5 @@
+{"first":"2026-12-31","log":[],
+"read":"2026-12-31","changed":"2026-12-31","id":"ratings","page":"money","title":"Credit ratings of the state","unit":"","source":"Ministry of Finance, Macroeconomic Monitor","url":"https://www.gov.cy/media/sites/11/2026/11/MOC-Nov-2026-EN-003.pdf","table":"November 2026, page 5","due":"2027-03-20","names":[],
+"pts":{
+},"rows":[["S&P","A","Positive","2026-09-18"],["Fitch","A","Stable","2026-11-06"],["DBRS","A","Positive","2026-09-04"],["Moody's","A3","Stable","2026-11-20"]],
+"hand":true,"state":"ok","daily":false,"age":9999}

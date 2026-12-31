@@ -1,0 +1,14 @@
+{"names":[""],
+"pts":{
+"2015":[22.8],
+"2016":[22.6],
+"2017":[21.4],
+"2018":[19.1],
+"2019":[18.9],
+"2020":[18.2],
+"2021":[17.3],
+"2022":[17.5],
+"2023":[17.4],
+"2024":[17.1],
+"2025":[17.1]},"first":"2026-12-31","log":[],
+"id":"poverty","page":"economy","title":"People at risk of poverty","unit":"% of people","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=en","table":"ilc_peps01n","age":560,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}

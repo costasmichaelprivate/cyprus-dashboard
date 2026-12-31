@@ -1,0 +1,14 @@
+{"names":["EU buyers","Non-EU buyers"],
+"pts":{
+"2026-01":[206,435],
+"2026-02":[231,440],
+"2026-03":[238,494],
+"2026-04":[197,452],
+"2026-05":[241,401],
+"2026-06":[297,519],
+"2026-07":[277,552],
+"2026-08":[197,385],
+"2026-09":[210,495],
+"2026-10":[216,511],
+"2026-11":[269,510]},"first":"2026-12-31","log":[],
+"id":"foreign","page":"homes","title":"Sale contracts with foreign buyers","unit":"properties a month","source":"Department of Lands and Surveys","url":"https://portal.dls.moi.gov.cy/en/statistics/","table":"Foreign Buyers","age":62,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}

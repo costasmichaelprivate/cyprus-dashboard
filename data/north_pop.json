@@ -1,0 +1,8 @@
+{"first":"2026-12-31","log":[],
+"read":"2026-12-31","changed":"2026-12-31","id":"north_pop","page":"people","title":"Population in the north, end of year","unit":"people","source":"State Planning Organization (north)","url":"https://www.devplan.org/arsiv/yayinlar/SEG-2024-1772017453365.pdf","table":"Main indicators 2024","due":"2027-03-31","names":[""],
+"pts":{
+"2020":[382836],
+"2021":[390745],
+"2022":[399727],
+"2023":[476214],
+"2024":[489308]},"note":"An estimate by the authorities there, not a count. The method changed from 2023, so the jump is not real growth.","hand":true,"state":"ok","daily":false,"age":9999}

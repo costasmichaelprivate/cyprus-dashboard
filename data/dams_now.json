@@ -1,0 +1,4 @@
+{"names":["All dams","Kouris","Asprokremmos","Evretou","Kannaviou","Kalavasos","Dipotamos","Lefkara","Germasogeia","Achna","Solea","Arminou","Polemidia","Tamasou","Mavrokolympos","Klirou","Vyzakia","Xyliatos","Argaka","Pomos","Kalopanayiotis","Agia Marina"],
+"pts":{
+"2026-12-31":[39.4,39.4,36.7,42.9,42.3,21.4,21.5,17.3,46.9,31.1,88.9,62.4,43.5,80.6,61.5,100,69.3,86.2,79.3,100,100,73.2]},"first":"2026-12-31","log":[],
+"id":"dams_now","page":"today","title":"Water in the dams","unit":"%","source":"Water Development Department","url":"https://dams.wdd.moa.gov.cy/","table":"api/latest","age":10,"daily":true,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
