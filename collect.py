@@ -53,7 +53,7 @@ def problem(old, names, new):
                 if x is not None and y not in (None, 0): seen += 1; far += abs(x - y) > .25 * abs(y) and abs(x - y) > .5
     if seen >= 8 and far > .3 * seen: return 'more than a third of the past figures changed a lot'
     # a jump in a new period: far outside anything this series has done before
-    fresh = [p for p in new if p not in o]
+    fresh = [p for p in new if p not in o and end(p) > end(k[-1])]  # older years may be added later
     for a, b in ix:
         h = [r[b] for r in o.values() if r[b] is not None]
         if len(h) < 12: continue
@@ -71,7 +71,7 @@ def save(i, d):
     t.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('"pts":{', '\n"pts":{\n').replace('],"', '],\n"'), encoding='utf-8', newline='\n'); t.replace(f)
 
 DAILY = {'dams_now', 'weather', 'air', 'sea'}
-RANGE = {'dams_now': (0, 115), 'weather': (-20, 50), 'air': (0, 2000), 'sea': (8, 36)}  # outside this is a broken sensor
+RANGE = {'dams_now': (0, 115), 'weather': (-20, 50), 'air': (0, 2000), 'sea': (8, 36), 'past_days': (-15, 50), 'past_nights': (-20, 40), 'past_rain': (0, 1500), 'past_sea': (8, 36), 'past_dust': (0, 500), 'dams_each': (0, 115)}  # outside this is a broken sensor
 def one(spec):
     i, page, title, unit, src, url, tab, age, read = spec; old = load(i); now = str(today())
     d = old or {'names': [], 'pts': {}, 'first': now, 'log': []}

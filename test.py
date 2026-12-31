@@ -2,7 +2,7 @@
    python test.py"""
 import datetime as dt, json, os, pathlib, shutil, sys, tempfile
 tmp = pathlib.Path(tempfile.mkdtemp()); os.environ['CYD_DATA'] = str(tmp)
-import collect, twin, sources
+import collect, twin, sources, hand
 bad = []
 def ok(name, got, want):
     print('pass' if got == want else 'FAIL', '|', name, '' if got == want else f'| wanted {want}, got {got}')
@@ -56,4 +56,59 @@ replies(b'', b'{"a": 1}'); ok('empty reply, then a good one', ask(), {'a': 1}); 
 replies(b'', b'', b''); ok('only empty replies', ask(), 'ValueError'); sources.urllib.request.urlopen, sources.time.sleep = real, nap
 # no two sets share a name, every link is https or a known http site
 ids = [s[0] for s in sources.S]; ok('names are unique', len(ids), len(set(ids))); ok('links are web links', [s[0] for s in sources.S if not s[5].startswith('http')], [])
-shutil.rmtree(tmp); print(f'{len(bad)} failed'); sys.exit(bool(bad))
+# older years put in front of a series are not a jump; a wild new figure still is
+older = {f'{y}-{m:02}': [500] for y in (2020, 2021, 2022) for m in range(1, 13)}
+fresh('h'); ok('older years are accepted', run('h', {**older, **base}), 'ok'); ok('older years are stored', store('h')['pts'].get('2020-01'), [500])
+fresh('n'); ok('wild new figure beside older years', run('n', {**older, **base, '2026-01': [900]}), 'HELD')
+# dates as the publishers write them
+ok('one-digit month', sources.per('2003M8'), '2003-08'); ok('two-digit month', sources.per('2003M12'), '2003-12')
+# dam readings: the 1st closes the month before, the 15th stands in only where the 1st is missing
+got = sources.by_month({'2000-01-15': 5, '2000-02-01': 7, '2000-03-15': 9}, lambda r: r)
+ok('reading of the 1st counts for the month before', got.get('2000-01'), 7); ok('and not for its own month', '2000-02' in got, False); ok('the 15th where the 1st is missing', got.get('2000-03'), 9)
+# weather months: one with many days missing is left out, the running month stays
+class Day(dt.date):
+    @classmethod
+    def today(cls): return cls(2026, 3, 4)
+real = sources.dt, sources.js; sources.dt = type('D', (), {'date': Day, 'timedelta': dt.timedelta})
+days = [f'2026-01-{d:02}' for d in range(1, 32)] + [f'2026-02-{d:02}' for d in range(1, 11)] + ['2026-03-01', '2026-03-02', '2026-03-03']
+sources.js = lambda u, **k: [{'daily': {'time': days, 'v': [10] * len(days)}} for _ in range(2)]; sources._om.clear()
+got = sources.openmeteo('om', 2026, 'https://test.invalid', ('v', 'v'), {'A': (1, 2), 'B': (3, 4)}, sources.mean)[1]; sources.dt, sources.js = real; sources._om.clear()
+ok('full month is kept', got.get('2026-01'), [10, 10]); ok('month with too few days is left out', '2026-02' in got, False); ok('running month is kept', got.get('2026-03'), [10, 10])
+# foreign buyers: a file that does not add up, or is for another year, is refused
+real = sources.links, sources.pdf
+sources.links = lambda u, pat: [u + '.pdf' if 'Foreign' in pat else 'https://test.invalid/poliseon-se-allodapous-2023']
+def foreign(year, eu):
+    row = f'01/{year} ' + ' '.join(map(str, [1, 2] * 5 + [eu, 10]))
+    sources.pdf = lambda u: ['\n'.join(['REGISTERED CONTRACTS OF SALES'] + [row] * 4)]
+    try: return sources.foreign()[1]
+    except ValueError as e: return str(e)
+ok('foreign buyers: a good file is read', foreign(2023, 5), {'2023-01': [5, 10] + [1, 2] * 5})
+ok('foreign buyers: districts do not add up', foreign(2023, 6), 'districts do not add up')
+ok('foreign buyers: file of the wrong year', foreign(2022, 5), '2022 found in the file for 2023'); sources.links, sources.pdf = real
+# weekly rates: the last day of each week, also across the new year
+real = sources.ecb
+sources.ecb = lambda k, since: ([''], {d: [v] for d, v in (('2026-01-05', 4), ('2025-12-29', 1), ('2026-01-02', 2), ('2025-12-26', 0), ('2026-01-07', 5))})
+ok('weekly keeps the last day of each week', sources.weekly('k', '2025')[1], {'2025-12-26': [0], '2026-01-02': [2], '2026-01-07': [5]}); sources.ecb = real
+# the ratings history must end at the ratings of today
+h = next(x for x in hand.H if x['id'] == 'ratings'); end = list(h['pts'].values())[-1]
+ok('ratings history ends at today\'s ratings', [end[h['names'].index(r[0])] for r in h['rows']], [hand.STEP[r[1]] for r in h['rows']])
+def by_hand():
+    try: hand.main(); return 'stored'
+    except AssertionError: return 'refused'
+keep = h['rows']; h['rows'] = [[keep[0][0], 'BB', *keep[0][2:]], *keep[1:]]; ok('a wrong rating of today is caught', by_hand(), 'refused'); h['rows'] = keep
+shutil.rmtree(tmp); # measured weather: trace of rain, typing slips, and a station copied from another
+def fake_met(copy):
+    rows = [['\ufeffDATE', 'LOCATION', 'MAX TEMP (Celcius)', 'MIN TEMP (Celcius)', 'Rain (mm)'], ['01/01/2015', sources.STATION['Limassol'][0], '15', '8', '0']]
+    for m in range(1, 13):
+        for d in range(1, 29):
+            for k, names in enumerate(sources.STATION.values()):
+                j = 0 if copy and k == 4 and m == 8 else k
+                rows.append([f'{d:02d}/{m:02d}/2025', names[-1], f'{20 + j + d / 10:.1f}' if (m, d, k) != (3, 1, 0) else '20..1', '10.0', 'tr' if d == 1 else '1' if d == 2 else ':' if m == 5 else '0'])
+    return rows
+_keep = sources._met[:]
+sources._met[:] = fake_met(True); _hot = sources.measured(2, sources.mean, 25)[1]; _wet = sources.measured(4, sum, 27)[1]
+ok('a station copied from another one is left out', _hot['2025-08'][4] is None and _hot['2025-08'][0] is not None and _hot['2025-07'][4] is not None, True)
+ok('a typing slip (20..1) is read as 20.1', round(sum([20.1] + [20 + d / 10 for d in range(2, 29)]) / 28, 1), _hot['2025-03'][0])
+ok('a trace of rain counts as 0, a missing day does not', _wet['2025-04'][0] == 1 and '2025-05' not in _wet, True)
+sources._met[:] = _keep
+print(f'{len(bad)} failed'); sys.exit(bool(bad))

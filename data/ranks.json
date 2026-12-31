@@ -1,5 +1,5 @@
 {"first":"2026-12-31","log":[],
-"read":"2026-12-31","changed":"2026-12-31","id":"ranks","page":"world","title":"World rankings","unit":"","source":"The three publishers","url":"https://www.wipo.int/edocs/gii-ranking/2026/cy.pdf","table":"","due":"2027-03-25","names":[],
+"read":"2026-12-31","changed":"2026-12-31","id":"ranks","page":"world","title":"World rankings","unit":"","source":"Transparency International, World Happiness Report","url":"https://images.transparencycdn.org/images/CPI-2025-Report-EN.pdf","table":"","due":"2027-03-25","names":[],
 "pts":{
-},"rows":[["Innovation",29,139,"2026","https://www.wipo.int/edocs/gii-ranking/2026/cy.pdf","WIPO"],["Clean government",49,null,"2025","https://images.transparencycdn.org/images/CPI-2025-Report-EN.pdf","Transparency International"],["Happiness",62,null,"2025","https://data.worldhappiness.report/country/CYP","World Happiness Report"]],
+},"rows":[["Clean government",49,null,"2025","https://images.transparencycdn.org/images/CPI-2025-Report-EN.pdf","Transparency International"],["Happiness",62,null,"2025","https://data.worldhappiness.report/country/CYP","World Happiness Report"]],
 "hand":true,"state":"ok","daily":false,"age":9999}

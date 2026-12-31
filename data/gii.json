@@ -1,0 +1,10 @@
+{"first":"2026-12-31","log":[],
+"read":"2026-12-31","changed":"2026-12-31","id":"gii","page":"world","title":"Rank in the Global Innovation Index","unit":"place","source":"World Intellectual Property Organization","url":"https://www.wipo.int/edocs/gii-ranking/2026/cy.pdf","table":"Cyprus GII ranking (2020-2026)","due":"2027-10-15","names":["Overall","What the country puts in","What comes out"],
+"pts":{
+"2020":[29,30,26],
+"2021":[28,31,21],
+"2022":[27,29,20],
+"2023":[28,33,21],
+"2024":[27,35,17],
+"2025":[25,36,16],
+"2026":[29,34,20]},"note":"Changes in the method affect comparisons between years.","hand":true,"state":"ok","daily":false,"age":9999}

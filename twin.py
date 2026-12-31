@@ -8,6 +8,10 @@ def es(code, q, p): return next(iter(s.js(f'https://ec.europa.eu/eurostat/api/di
 def ec(key, p):
     n, r = s.ecb(key, p[:4]); return r[p][0]
 def near(a, b, tol): return a is not None and b is not None and abs(a - b) <= tol
+def worst(rows, tol):
+    """of many (period, figure, second figure) the pair furthest apart; 'from to' says how much was compared"""
+    rows = list(rows); p, a, b = max(rows, key=lambda r: abs(r[1] - r[2]))
+    return f'{min(r[0] for r in rows)} to {max(r[0] for r in rows)}', a, b, tol
 def checks():
     c = []
     def add(name, f):
@@ -29,8 +33,27 @@ def checks():
     def tour(): p, v = last('tourmoney'); return p, at('tourists', p), s.cystat(s.PATH['2031010E'], 'MONTH', since=p, ARRIVALS='Arrivals of tourists')[1][p][0], 0
     def road(): p, v = last('fatal'); return p, v, es('tran_r_acci', 'unit=NR&victim=KIL', p), 0
     def dam(): p = list(L('dams_now')['pts'])[-1]; return p, at('dams_now', p), at('dams', p[:7]), .3
+    def dams_sum():
+        each, size, all_ = L('dams_each'), L('dams_size'), L('dams')['pts']; cap = dict(zip(size['names'], list(size['pts'].values())[-1]))
+        def together(r):
+            have = [(x, cap[n]) for n, x in zip(each['names'], r) if x is not None]
+            return round(sum(x * k for x, k in have) / sum(k for _, k in have), 2)
+        return worst(((p, together(r), all_[p][0]) for p, r in each['pts'].items() if p in all_), .15)
+    def buyers():  # both kinds of buyer, every month: districts against the total
+        return worst(((p, r[k], sum(r[2 + k::2])) for p, r in L('foreign')['pts'].items() for k in (0, 1)), 0)
+    def quake():
+        day = L('quakes')['pts']; m = L('quakes_month')['pts']; now = f'{collect.today():%Y-%m}'
+        full = [p for p in m if p < now and sum(d[:7] == p for d in day) == collect.end(p).day]
+        p = full[-1]; return p, m[p][0], sum(r[0] for d, r in day.items() if d[:7] == p), 0
+    def roads_police():
+        e = L('roads')['pts']; return worst(((p, r[0], e[p][0]) for p, r in L('fatal')['pts'].items() if p in e), 0)
+    def roads_parts():
+        e = L('roads')['pts']; return worst(((p, e[p][0], sum(r)) for p, r in L('roads_who')['pts'].items() if p in e and p > '2013' and None not in r), 1)  # Eurostat also has 'unknown', and its two tables differ for 2013
+    def job_all():  # only months that have all five districts
+        return worst(((p, r[0], sum(r[1:])) for p, r in L('jobless_district')['pts'].items() if None not in r), 0)
     for n, f in (('Births', births), ('Deaths', deaths), ('Population', people), ('Inflation', infl), ('Public debt', debt), ('Growth', gdp), ('Tourists: countries add up', nat),
-                 ('Citizenship adds up', ctot), ('Districts add up', dist), ('Net migration', net), ('Unemployed: districts add up', job), ('Tourists: two tables', tour), ('Road deaths: police and Eurostat', road), ('Dams: two feeds', dam)): add(n, f)
+                 ('Citizenship adds up', ctot), ('Districts add up', dist), ('Net migration', net), ('Unemployed: districts add up', job), ('Tourists: two tables', tour), ('Road deaths: police and Eurostat', road), ('Dams: two feeds', dam), ('Dams: each dam adds up to all dams', dams_sum), ('Foreign buyers: districts add up', buyers),
+                 ('Earthquakes: by month and by day', quake), ('Road deaths by year: Eurostat and police', roads_police), ('Road deaths: who died adds up', roads_parts), ('Unemployed: districts add up, all months', job_all)): add(n, f)
     return c
 if __name__ == '__main__':
     r = checks()
