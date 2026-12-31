@@ -45,6 +45,15 @@ for k in range(12):
     seen, say = alarm.due(alarm.faults(f, {'rows': []}, t), seen, t); days += [k] * len(say)
 ok('alarm for a dead source', days, [3, 10]); f['x']['state'] = 'ok'; ok('no alarm once cured', alarm.due(alarm.faults(f, {'rows': []}, t), seen, t), ({}, []))
 ok('alarm for a late publisher', len(alarm.faults(f, {'rows': []}, D(2026, 6, 1))), 1); ok('alarm for disagreement', len(alarm.faults({}, {'rows': [['Births', '2025', 1, 2, 'DIFFERENT']]}, t)), 1)
+# an empty or broken reply is asked for again, not taken as an answer
+import io
+real, nap = sources.urllib.request.urlopen, sources.time.sleep; sources.time.sleep = lambda s: None
+def replies(*r): q = list(r); sources.urllib.request.urlopen = lambda *a, **k: io.BytesIO(q.pop(0))
+def ask():
+    try: return sources.js('https://test.invalid/x')
+    except Exception as e: return type(e).__name__
+replies(b'', b'{"a": 1}'); ok('empty reply, then a good one', ask(), {'a': 1}); replies(b'<html>busy', b'{"a": 1}'); ok('broken reply, then a good one', ask(), {'a': 1})
+replies(b'', b'', b''); ok('only empty replies', ask(), 'ValueError'); sources.urllib.request.urlopen, sources.time.sleep = real, nap
 # no two sets share a name, every link is https or a known http site
 ids = [s[0] for s in sources.S]; ok('names are unique', len(ids), len(set(ids))); ok('links are web links', [s[0] for s in sources.S if not s[5].startswith('http')], [])
 shutil.rmtree(tmp); print(f'{len(bad)} failed'); sys.exit(bool(bad))

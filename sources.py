@@ -10,7 +10,7 @@ TRM = {m: i + 1 for i, m in enumerate('OCAK ŞUBAT MART NİSAN MAYIS HAZİRAN TE
 EU = 'EU27_2020 AT BE BG CY CZ DE DK EE EL ES FI FR HR HU IE IT LT LU LV MT NL PL PT RO SE SI SK'.split()
 _last = {}
 
-def get(url, data=None, timeout=40, tries=3):
+def get(url, data=None, timeout=40, tries=3, check=None):
     host = urllib.parse.urlsplit(url).netloc
     for n in range(tries):
         gap = 3.2 if 'cystatdb' in host else .3
@@ -20,7 +20,10 @@ def get(url, data=None, timeout=40, tries=3):
         try:
             h = dict(UA, **({'Content-Type': 'application/json'} if data else {}))
             r = urllib.request.Request(url, data=json.dumps(data).encode() if data else None, headers=h)
-            with urllib.request.urlopen(r, timeout=timeout) as f: return f.read()
+            with urllib.request.urlopen(r, timeout=timeout) as f: body = f.read()
+            if not body.strip(): raise ValueError('empty reply')
+            if check: check(body.decode('utf-8-sig', 'replace'))  # a broken reply is asked for again
+            return body
         except urllib.error.HTTPError as e:
             if e.code in (400, 401, 403, 404) or n == tries - 1: raise
         except Exception:
@@ -28,7 +31,7 @@ def get(url, data=None, timeout=40, tries=3):
         time.sleep(6 * (n + 1))
 
 def text(url, **k): return get(url, **k).decode('utf-8-sig', 'replace')
-def js(url, **k): return json.loads(text(url, **k))
+def js(url, **k): return json.loads(text(url, check=json.loads, **k))
 def num(s): return float(str(s).replace(',', '').strip())
 def per(s):
     s = str(s).strip()

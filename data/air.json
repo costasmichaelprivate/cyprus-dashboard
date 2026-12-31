@@ -1,4 +1,4 @@
-{"names":["Nicosia","Limassol","Larnaca","Paphos","Zygi","Ayia Marina Xyliatou","Paralimni","Kalavasos","Ormidia"],
+{"names":["Nicosia","Limassol","Paphos","Zygi","Ayia Marina Xyliatou","Paralimni","Kalavasos","Ormidia"],
 "pts":{
-"2026-12-31":[8.4,5.7,0.9,2.6,6,3.8,6.6,8.7,6]},"first":"2026-12-31","log":[],
-"id":"air","page":"today","title":"Fine dust in the air (PM2.5)","unit":"µg/m³","source":"Department of Labour Inspection","url":"https://www.airquality.dli.mlsi.gov.cy/","table":"all_stations_data_PM","age":3,"daily":true,"changed":"2026-12-31","read":"2026-12-31","state":"failed","time":"13:00","error":"JSONDecodeError: Expecting value: line 1 column 1 (char 0)"}
+"2026-12-31":[8.1,8,7,6.2,3.8,8.2,6.1,7.5]},"first":"2026-12-31","log":[],
+"id":"air","page":"today","title":"Fine dust in the air (PM2.5)","unit":"µg/m³","source":"Department of Labour Inspection","url":"https://www.airquality.dli.mlsi.gov.cy/","table":"all_stations_data_PM","age":3,"daily":true,"changed":"2026-12-31","read":"2026-12-31","state":"ok","time":"14:00"}
