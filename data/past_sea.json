@@ -264,4 +264,4 @@
 "2026-10":[25.5,25.6,25.2,25.9],
 "2026-11":[22.7,22.8,22.8,22.8],
 "2026-12":[19.8,19.7,20.1,19.6]},"first":"2026-12-31","log":[],
-"id":"past_sea","page":"today","title":"Sea temperature by month","unit":"°C","source":"NOAA Coral Reef Watch (satellite)","url":"https://coralreefwatch.noaa.gov/product/5km/index_5km_sst.php","table":"CRW_SST, 5 km","age":62,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"past_sea","page":"today","title":"Sea temperature by month","unit":"°C","source":"NOAA Coral Reef Watch (satellite)","url":"https://coralreefwatch.noaa.gov/product/5km/index_5km_sst.php","table":"CRW_SST, 5 km","age":62,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"failed","error":"URLError: <urlopen error [Errno 110] Connection timed out>"}
