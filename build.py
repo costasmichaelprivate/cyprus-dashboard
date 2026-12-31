@@ -2,7 +2,7 @@
 import json, pathlib, shutil, collect
 R = pathlib.Path(__file__).parent; OUT = R / 'site'
 NAME = {'Lefkosia': 'Nicosia', 'Lemesos': 'Limassol', 'Larnaka': 'Larnaca', 'Pafos': 'Paphos', 'Ammochostos': 'Famagusta', 'Other European Union Citizens': 'Other EU', 'Non European Union Citizens': 'Outside the EU',
-        'Total of long term immigrants': 'Moved in', 'Emigrants': 'Moved out', 'Net migration': 'Difference', 'Imports (c.i.f.)': 'Imports', 'Exports (f.o.b.)': 'Exports', 'Males': 'Men', 'Females': 'Women'}
+        'Total of long term immigrants': 'Moved in', 'Emigrants': 'Moved out', 'Net migration': 'Difference', 'Imports (c.i.f.)': 'Imports', 'Exports (f.o.b.)': 'Exports', 'Average monthly earnings - Unadjusted (€)': 'Euro a month', '% change - same quarter of previous year': 'Change on a year earlier, %', 'Males': 'Men', 'Females': 'Women'}
 TWIN = {'Births': 'births', 'Deaths': 'deaths', 'Population': 'citizens', 'Inflation': 'hicp', 'Public debt': 'debt', 'Growth': 'gdp', 'Tourists: countries add up': 'country', 'Citizenship adds up': 'citizens', 'Districts add up': 'pop_district',
         'Net migration': 'migration', 'Unemployed: districts add up': 'jobless_district', 'Tourists: two tables': 'tourists', 'Road deaths: police and Eurostat': 'fatal', 'Dams: two feeds': 'dams'}
 def licence(src):

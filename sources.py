@@ -368,7 +368,7 @@ S = [
  ('cpi', 'economy', 'Inflation, national measure', '% on a year earlier', CYS + ' (change worked out here)', cyl('0410055E'), '0410055E', 62, cpi_change),
  ('jobless', 'economy', 'Unemployment', '% of workforce, seasonally adjusted', EST, esl('une_rt_m'), 'une_rt_m', 95, ES('une_rt_m', 's_adj=SA&unit=PC_ACT&sex=T', 'age', ['TOTAL', 'Y_LT25'], since='2005-01', names=['Everyone', 'Under 25'])),
  ('jobless_district', 'economy', 'Registered unemployed by district', 'people', CYS, cyl('0121040E'), '0121040E', 62, C('0121040E', 'MONTH', 'DISTRICT', ['Total', 'Lefkosia', 'Lemesos', 'Larnaka', 'Pafos', 'Ammochostos'], since='2010-01')),
- ('pay', 'economy', 'Average monthly pay', '€', CYS, cyl('1110010E'), '1110010E', 200, C('1110010E', 'QUARTER', SEX='Total', INDICATOR='Average monthly earnings - Unadjusted (€)')),
+ ('pay', 'economy', 'Average monthly pay', '€', CYS, cyl('1110010E'), '1110010E', 200, C('1110010E', 'QUARTER', 'INDICATOR', ['Average monthly earnings - Unadjusted (€)', '% change - same quarter of previous year'], SEX='Total')),
  ('wages', 'economy', 'Average monthly pay, seasonally adjusted', '€, seasonally adjusted', CYS, cyl('1110010E'), '1110010E', 200, C('1110010E', 'QUARTER', 'SEX', ['Total', 'Males', 'Females'], INDICATOR='Average monthly earnings - Seasonally Adjusted Data (€)')),
  ('minwage', 'economy', 'Minimum wage', '€ a month', EST, esl('earn_mw_cur'), 'earn_mw_cur', 230, ES('earn_mw_cur', 'currency=EUR', since='2023-S1')),
  ('debt', 'economy', 'Public debt', '% of GDP', EST, esl('gov_10q_ggdebt'), 'gov_10q_ggdebt', 220, ES('gov_10q_ggdebt', 'na_item=GD&sector=S13&unit=PC_GDP', since='2005-Q1')),
