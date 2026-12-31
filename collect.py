@@ -1,6 +1,7 @@
 """Reads every source, checks it, and stores it in data/<id>.json.
    python collect.py            all sources
    python collect.py ids a b    only these
+   python collect.py now        only the readings that change through the day
    python collect.py laptop     only the ones GitHub's computers cannot reach"""
 import concurrent.futures as cf, datetime as dt, json, os, pathlib, re, sys, traceback
 from zoneinfo import ZoneInfo
@@ -70,12 +71,15 @@ def save(i, d):
     t.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('"pts":{', '\n"pts":{\n').replace('],"', '],\n"'), encoding='utf-8', newline='\n'); t.replace(f)
 
 DAILY = {'dams_now', 'weather', 'air', 'sea'}
+RANGE = {'dams_now': (0, 115), 'weather': (-20, 50), 'air': (0, 2000), 'sea': (8, 36)}  # outside this is a broken sensor
 def one(spec):
     i, page, title, unit, src, url, tab, age, read = spec; old = load(i); now = str(today())
     d = old or {'names': [], 'pts': {}, 'first': now, 'log': []}
     d.update(id=i, page=page, title=title, unit=unit, source=src, url=url, table=tab, age=age, daily=i in DAILY)
     try:
-        names, pts, *more = read(); pts = clean(names, pts); why = problem(old, names, pts)
+        names, pts, *more = read()
+        if i in RANGE: lo, hi = RANGE[i]; pts = {p: [x if x is not None and lo <= x <= hi else None for x in r] for p, r in pts.items()}
+        pts = clean(names, pts); why = problem(old, names, pts)
         if why:
             # the same odd figure on a second day is accepted: it is then the publisher's figure, not a glitch
             h = old.get('held') or {}
@@ -90,7 +94,7 @@ def one(spec):
                     for k, n in enumerate(names):
                         if n in ix and old['pts'][p][ix[n]] not in (None, r[k]): d['log'].append([now, p, f"{n + ': ' if n else ''}{old['pts'][p][ix[n]]} → {r[k]}"])
             d['log'] = d['log'][-60:]
-            if names == old['names']: pts = {**old['pts'], **pts}; pts = dict(sorted(pts.items(), key=lambda k: (end(k[0]), k[0])))
+            if names == old['names'] and not (more and more[0].get('whole')): pts = {**old['pts'], **pts}; pts = dict(sorted(pts.items(), key=lambda k: (end(k[0]), k[0])))
         if d['daily']: pts = dict(list(pts.items())[-400:])
         if old is None or names != old['names'] or pts != old['pts']: d['changed'] = now
         d.update(names=names, pts=pts, read=now, state='ok', **(more[0] if more else {})); save(i, d)
@@ -104,6 +108,7 @@ def one(spec):
 def main(a):
     S = sources.S
     if a and a[0] == 'ids': S = [s for s in S if s[0] in a[1:]]
+    elif a and a[0] == 'now': S = [s for s in S if s[0] in DAILY | {'quakes'}]
     elif a and a[0] == 'laptop': S = [s for s in S if s[0] in sources.LAPTOP]
     elif os.environ.get('GITHUB_ACTIONS'): S = [s for s in S if s[0] not in sources.LAPTOP]
     # one line of work per website, so no site gets several calls at once

@@ -1,0 +1,55 @@
+name: update
+on:
+  schedule:
+    - cron: '23 4,13 * * *'               # every source, twice a day
+    - cron: '23 7,10,16,19 * * *'         # weather, sea, dust, dams, earthquakes
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+concurrency: {group: site, cancel-in-progress: false}
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions: {contents: write}
+    outputs: {alarm: "${{ steps.alarm.outputs.text }}"}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with: {ref: main}
+      - run: python3 -m venv .venv && .venv/bin/pip install -q --only-binary :all: -r requirements.txt
+      - run: .venv/bin/python test.py
+      - name: Read the sources
+        env: {CRON: "${{ github.event.schedule }}", EVENT: "${{ github.event_name }}"}
+        run: |
+          if [ "$EVENT" = push ]; then echo "page change only"
+          elif [ "$CRON" = '23 7,10,16,19 * * *' ]; then .venv/bin/python collect.py now
+          else .venv/bin/python collect.py; .venv/bin/python twin.py || true; fi
+      - id: alarm
+        run: |
+          { echo 'text<<END_OF_ALARM'; .venv/bin/python alarm.py; echo END_OF_ALARM; } >> "$GITHUB_OUTPUT"
+      - run: .venv/bin/python build.py
+      - name: Keep the figures
+        run: |
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data; git diff --cached --quiet || { git commit -qm "Figures $(date -u +%F)"; git pull -q --rebase; git push -q; }
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf  # v5.0.1
+        with: {path: site}
+  deploy:
+    needs: update
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions: {pages: write, id-token: write}
+    environment: {name: github-pages, url: "${{ steps.d.outputs.page_url }}"}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346  # v5.0.1
+  alarm:
+    needs: [update, deploy]
+    if: needs.update.outputs.alarm != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: A fault has lasted. The page is up; this run is marked failed so that GitHub sends an email.
+        env: {TEXT: "${{ needs.update.outputs.alarm }}"}
+        run: echo "$TEXT"; exit 1

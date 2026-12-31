@@ -315,7 +315,8 @@ def wiki():
     return [''], {f"{x['timestamp'][:4]}-{x['timestamp'][4:6]}": [x['views']] for x in j['items']}
 def refugees():
     j = js('https://api.unhcr.org/population/v1/population/?limit=100&yearFrom=2005&coa=CYP&cf_type=ISO')['items']
-    return ['Refugees', 'Asylum seekers'], {str(x['year']): [int(x['refugees']), int(x['asylum_seekers'])] for x in j}
+    # until the June report of the next year, a year's figure is a count at the middle of that year
+    return ['Refugees', 'Asylum seekers'], {str(x['year']) + ('-06' if dt.date.today() < dt.date(x['year'] + 1, 6, 1) else ''): [int(x['refugees']), int(x['asylum_seekers'])] for x in j}, {'whole': True}
 def power():
     k = ['TOTAL', 'O4000XBIO', 'RA300', 'RA420', 'BIOE']
     n, p = eurostat('nrg_cb_pem', 'unit=GWH', 'siec', since='2017-01')
