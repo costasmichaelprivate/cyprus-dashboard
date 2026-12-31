@@ -271,6 +271,18 @@ ARC, DAYV = 'https://archive-api.open-meteo.com/v1/archive', 'temperature_2m_max
 def past_days(): return (*openmeteo('past_days', 2005, ARC, (DAYV, 'temperature_2m_max'), TOWN, mean), {'note': 'A model, used only for months the Department of Meteorology has not published yet.'})
 def past_nights(): return (*openmeteo('past_nights', 2005, ARC, (DAYV, 'temperature_2m_min'), TOWN, mean), {'note': 'A model, used only for months the Department of Meteorology has not published yet.'})
 def past_rain(): return (*openmeteo('past_rain', 2005, ARC, (DAYV, 'precipitation_sum'), TOWN, sum), {'note': 'A model, used only for months the Department of Meteorology has not published yet.'})
+# the same NOAA set on three public servers; each stops answering at times, so they stand in for one another
+SEA = (('https://oceanwatch.pifsc.noaa.gov/erddap/griddap/CRW_sst_v3_1', 'analysed_sst'), ('https://coastwatch.noaa.gov/erddap/griddap/noaacrwsstDaily', 'analysed_sst'),
+       ('https://pae-paha.pacioos.hawaii.edu/erddap/griddap/dhw_5km', 'CRW_SST'))  # the last one lacks some days (5 in October 2026), so it comes last
+def sea_text(dims, timeout):
+    bad = []
+    for base, var in SEA:
+        try:
+            t = text(f"{base}.csv?{urllib.parse.quote(var + dims, safe='():,')}", timeout=timeout, tries=1)
+            if not t.startswith('time,latitude,longitude,') or t.count('\n') < 3: raise ValueError('not the expected table')
+            return t
+        except Exception as e: bad.append(f'{urllib.parse.urlsplit(base).netloc}: {type(e).__name__} {e}'[:90])
+    raise ValueError('no server answered. ' + '; '.join(bad))
 def past_sea():
     """Monthly average of the daily satellite reading, free to use from 2002 with NOAA Coral Reef Watch named.
     One request at a time: the server stops answering when pushed. All years take about 15 minutes, later runs seconds."""
@@ -287,9 +299,8 @@ def past_sea():
     while a <= now:
         stop = dt.date(a.year, 12, 31)
         b = f'({stop}T12:00:00Z)' if stop < now - dt.timedelta(days=10) else '(last)'
-        q = urllib.parse.quote(f'CRW_SST[({a}T12:00:00Z):1:{b}]{box}', safe='():,')
         seen = set()
-        for l in text(f'https://pae-paha.pacioos.hawaii.edu/erddap/griddap/dhw_5km.csv?{q}', timeout=180).strip().split('\n')[2:]:
+        for l in sea_text(f'[({a}T12:00:00Z):1:{b}]{box}', 60 if old else 180).strip().split('\n')[2:]:
             t, lat, lon, v = l.split(',')
             n = cell.get((f'{float(lat):.3f}', f'{float(lon):.3f}'))
             if n is None: continue

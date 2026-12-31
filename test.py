@@ -96,6 +96,18 @@ def by_hand():
     try: hand.main(); return 'stored'
     except AssertionError: return 'refused'
 keep = h['rows']; h['rows'] = [[keep[0][0], 'BB', *keep[0][2:]], *keep[1:]]; ok('a wrong rating of today is caught', by_hand(), 'refused'); h['rows'] = keep
+# sea: when one server is silent or sends a page instead of a table, the next one is asked
+real = sources.text; asked = []; good = 'time,latitude,longitude,x\nUTC,a,b,c\n2026-12-01T12:00:00Z,34.625,33.125,21.8\n'
+def servers(*says):
+    asked.clear(); says = list(says)
+    def f(u, **k):
+        asked.append(u.split('/')[2]); x = says.pop(0)
+        if isinstance(x, Exception): raise x
+        return x
+    sources.text = f
+    try: return sources.sea_text('[x]', 1)
+    except ValueError as e: return str(e)[:18]
+ok('sea: the second server stands in', servers(OSError('silent'), good), good); ok('sea: a web page is not a table', (servers('<html>busy', good), len(set(asked))), (good, 2)); ok('sea: all silent is a fault', servers(OSError(), OSError(), OSError()), 'no server answered'); sources.text = real
 shutil.rmtree(tmp); # measured weather: trace of rain, typing slips, and a station copied from another
 def fake_met(copy):
     rows = [['\ufeffDATE', 'LOCATION', 'MAX TEMP (Celcius)', 'MIN TEMP (Celcius)', 'Rain (mm)'], ['01/01/2015', sources.STATION['Limassol'][0], '15', '8', '0']]
