@@ -320,12 +320,14 @@ def past_sea():
     return list(COAST), out
 def past_dust(): return openmeteo('past_dust', 2013, 'https://air-quality-api.open-meteo.com/v1/air-quality', ('pm2_5',) * 2, {k: v for k, v in TOWN.items() if k != 'Troodos'}, mean, True) + ({'note': 'A model. Its averages for Nicosia in 2022 to 2024 are about 30% below those of the official measuring stations. Good for the shape over time, not for the exact level.'},)
 def quakes_month():
-    """Number and strongest each month since 2005, in the same box"""
+    """Number and strongest each month since 2005, in the same box. This year is asked for together with last year: in January it may have no earthquake yet, and the service then sends an empty reply."""
     import collect
     now = dt.date.today(); y0 = now.year - 1 if (collect.DATA / 'quakes_month.json').exists() else 2005; out = {}
-    for y in range(y0, now.year + 1):
-        t = text(f'https://www.seismicportal.eu/fdsnws/event/1/query?minlat=33.8&maxlat=36.2&minlon=31.5&maxlon=35.2&start={y}-01-01&end={y + 1}-01-01&limit=20000&format=text').strip().split('\n'); h = t[0].lstrip('#').split('|')
-        for m in range(1, 13 if y < now.year else now.month + 1): out[f'{y}-{m:02d}'] = [0, None]
+    for y in range(y0, now.year):
+        z = y + 1 if y < now.year - 1 else now.year + 1
+        t = text(f'https://www.seismicportal.eu/fdsnws/event/1/query?minlat=33.8&maxlat=36.2&minlon=31.5&maxlon=35.2&start={y}-01-01&end={z}-01-01&limit=20000&format=text').strip().split('\n'); h = t[0].lstrip('#').split('|')
+        for a in range(y, z):
+            for m in range(1, 13 if a < now.year else now.month + 1): out[f'{a}-{m:02d}'] = [0, None]
         for l in t[1:]:
             r = dict(zip(h, l.split('|'))); o = out.get(r['Time'][:7])
             if o: o[0] += 1; o[1] = max(o[1] or 0, float(r['Magnitude']))

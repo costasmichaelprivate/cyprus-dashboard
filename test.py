@@ -123,4 +123,16 @@ ok('a station copied from another one is left out', _hot['2025-08'][4] is None a
 ok('a typing slip (20..1) is read as 20.1', round(sum([20.1] + [20 + d / 10 for d in range(2, 29)]) / 28, 1), _hot['2025-03'][0])
 ok('a trace of rain counts as 0, a missing day does not', _wet['2025-04'][0] == 1 and '2025-05' not in _wet, True)
 sources._met[:] = _keep
+# 1 January: no earthquake yet this year, and the service sends nothing for a year without one
+class _jan(sources.dt.date):
+    @classmethod
+    def today(cls): return cls(2027, 1, 1)
+def _sky(u, *a, **k):
+    if 'start=2027' in u: raise ValueError('empty reply')
+    return '#EventID|Time|Magnitude\n1|2026-12-30T01:00:00|3.1\n2|2026-12-30T02:00:00|2.0'
+_t, _d = sources.text, sources.dt.date; sources.text, sources.dt.date = _sky, _jan
+try: _q = sources.quakes_month()[1]
+except ValueError as e: _q = {'2027-01': str(e), '2026-12': None}
+sources.text, sources.dt.date = _t, _d
+ok('a new year without an earthquake yet', (_q['2026-12'], _q['2027-01']), ([2, 3.1], [0, None]))
 print(f'{len(bad)} failed'); sys.exit(bool(bad))
