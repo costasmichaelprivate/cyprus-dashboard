@@ -23,4 +23,4 @@
 "2026-Q1":[111.1],
 "2026-Q2":[103.4],
 "2026-Q3":[109.9]},"first":"2026-12-31","log":[],
-"id":"newfirms","page":"money","title":"New business registrations","unit":"index, 2021 = 100","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/sts_rb_q/default/table?lang=en","table":"sts_rb_q","age":170,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"newfirms","page":"money","title":"New business registrations","unit":"index, 2021 = 100","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/sts_rb_q/default/table?lang=en","table":"sts_rb_q","age":170,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

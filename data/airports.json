@@ -273,4 +273,4 @@
 "2026-07":[1147903,485546],
 "2026-08":[1246779,525607],
 "2026-09":[1074248,453224]},"first":"2026-12-31","log":[],
-"id":"airports","page":"tourism","title":"Airport passengers","unit":"a month","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table?lang=en","table":"avia_paoa","age":110,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"airports","page":"tourism","title":"Airport passengers","unit":"a month","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table?lang=en","table":"avia_paoa","age":110,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

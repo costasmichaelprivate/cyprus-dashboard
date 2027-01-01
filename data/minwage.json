@@ -8,4 +8,4 @@
 "2025-S2":[1000],
 "2026-S1":[1088],
 "2026-S2":[1088]},"first":"2026-12-31","log":[],
-"id":"minwage","page":"economy","title":"Minimum wage","unit":"€ a month","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table?lang=en","table":"earn_mw_cur","age":230,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"minwage","page":"economy","title":"Minimum wage","unit":"€ a month","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table?lang=en","table":"earn_mw_cur","age":230,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

@@ -38,4 +38,4 @@
 "2025-S1":[0.2932,0.2879],
 "2025-S2":[0.2774,0.2896],
 "2026-S1":[0.2688,0.2832]},"first":"2026-12-31","log":[],
-"id":"elprice","page":"energy","title":"Electricity price for homes","unit":"€ per kWh","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en","table":"nrg_pc_204","age":320,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"elprice","page":"energy","title":"Electricity price for homes","unit":"€ per kWh","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en","table":"nrg_pc_204","age":320,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

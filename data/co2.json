@@ -56,4 +56,4 @@
 "2023":[5.28171],
 "2024":[5.25263],
 "2025":[5.32118]},"first":"2026-12-31","log":[],
-"id":"co2","page":"energy","title":"CO₂ per person","unit":"tonnes","source":"Our World in Data","url":"https://ourworldindata.org/grapher/co-emissions-per-capita?country=CYP","table":"co-emissions-per-capita","age":800,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"co2","page":"energy","title":"CO₂ per person","unit":"tonnes","source":"Our World in Data","url":"https://ourworldindata.org/grapher/co-emissions-per-capita?country=CYP","table":"co-emissions-per-capita","age":800,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

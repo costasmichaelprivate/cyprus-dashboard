@@ -310,4 +310,4 @@
 "2026-08":[562],
 "2026-09":[554.1],
 "2026-10":[470.8]},"first":"2026-12-31","log":[],
-"id":"tourmoney","page":"tourism","title":"Income from tourism","unit":"€ million a month","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Tourism__Revenue%20from%20Tourism__Monthly/2031010E.px/","table":"2031010E","age":95,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"tourmoney","page":"tourism","title":"Income from tourism","unit":"€ million a month","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Tourism__Revenue%20from%20Tourism__Monthly/2031010E.px/","table":"2031010E","age":95,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

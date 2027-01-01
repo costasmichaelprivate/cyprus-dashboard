@@ -320,4 +320,4 @@
 "2026-06":[2098622],
 "2026-07":[2481772],
 "2026-09":[2446436]},"first":"2026-12-31","log":[],
-"id":"nights","page":"tourism","title":"Nights in hotels and other lodging","unit":"a month","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nim/default/table?lang=en","table":"tour_occ_nim","age":130,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"nights","page":"tourism","title":"Nights in hotels and other lodging","unit":"a month","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nim/default/table?lang=en","table":"tour_occ_nim","age":130,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

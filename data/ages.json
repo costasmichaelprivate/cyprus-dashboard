@@ -13,4 +13,4 @@
 "2023":[966365,51042,47315,49099,46785,52740,67821,77939,80977,77208,64752,61801,58937,58443,50536,43813,36170,23129,12426,5432],
 "2024":[982966,51902,47868,49271,48371,52534,66112,78091,81464,79989,66859,63220,59143,58572,52990,45120,37785,24382,13514,5779],
 "2025":[997361,51120,48991,49251,49704,51581,64078,77525,81701,82194,71052,63713,60548,59056,54886,46073,39667,25295,14728,6198]},"first":"2026-12-31","log":[],
-"id":"ages","page":"people","title":"Population by age","unit":"people","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Population__Population/1820035E.px/","table":"1820035E","age":740,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"ages","page":"people","title":"Population by age","unit":"people","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Population__Population/1820035E.px/","table":"1820035E","age":740,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

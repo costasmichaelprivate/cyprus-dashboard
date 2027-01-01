@@ -36,4 +36,4 @@
 "2023":[34],
 "2024":[41],
 "2025":[45]},"first":"2026-12-31","log":[],
-"id":"roads","page":"people","title":"Road deaths by year","unit":"a year","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/tran_r_acci/default/table?lang=en","table":"tran_r_acci","age":740,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"roads","page":"people","title":"Road deaths by year","unit":"a year","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/tran_r_acci/default/table?lang=en","table":"tran_r_acci","age":740,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

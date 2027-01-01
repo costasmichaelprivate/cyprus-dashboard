@@ -117,4 +117,4 @@
 "2026-07":[451.308,18.331,193.886,2.99],
 "2026-08":[461.176,15.544,178.824,2.93],
 "2026-09":[395.898,16.268,160.29,2.88]},"first":"2026-12-31","log":[],
-"id":"power","page":"energy","title":"Electricity by source","unit":"GWh a month","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=en","table":"nrg_cb_pem","age":130,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"power","page":"energy","title":"Electricity by source","unit":"GWh a month","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table?lang=en","table":"nrg_cb_pem","age":130,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

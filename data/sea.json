@@ -1,4 +1,5 @@
 {"names":["Limassol","Larnaca","Paphos","Ayia Napa"],
 "pts":{
-"2026-12-31":[18.7,19,18.4,18.5]},"first":"2026-12-31","log":[],
-"id":"sea","page":"today","title":"Sea temperature","unit":"°C","source":"Open-Meteo (model)","url":"https://open-meteo.com/en/docs/marine-weather-api","table":"marine","age":3,"daily":true,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"2026-12-31":[18.7,19,18.4,18.5],
+"2027-01-01":[18.6,19,18.3,18.5]},"first":"2026-12-31","log":[],
+"id":"sea","page":"today","title":"Sea temperature","unit":"°C","source":"Open-Meteo (model)","url":"https://open-meteo.com/en/docs/marine-weather-api","table":"marine","age":3,"daily":true,"changed":"2027-01-01","read":"2027-01-01","state":"ok"}

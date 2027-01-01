@@ -264,4 +264,4 @@
 "2026-10":[53,3.7],
 "2026-11":[37,3.2],
 "2026-12":[41,4.1]},"first":"2026-12-31","log":[],
-"id":"quakes_month","page":"today","title":"Earthquakes around Cyprus by month","unit":"a month","source":"European earthquake centre (EMSC)","url":"https://www.seismicportal.eu/","table":"fdsnws/event","age":62,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"quakes_month","page":"today","title":"Earthquakes around Cyprus by month","unit":"a month","source":"European earthquake centre (EMSC)","url":"https://www.seismicportal.eu/","table":"fdsnws/event","age":62,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"failed","error":"ValueError: empty reply"}

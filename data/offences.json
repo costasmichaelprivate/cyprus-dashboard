@@ -17,4 +17,4 @@
 "2022":[1128,613,1025,478,177,96,7],
 "2023":[1126,583,1094,577,156,62,10],
 "2024":[985,632,1062,472,170,93,9]},"first":"2026-12-31","log":[],
-"id":"offences","page":"people","title":"Offences recorded by the police","unit":"cases a year","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/crim_off_cat/default/table?lang=en","table":"crim_off_cat","age":900,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"offences","page":"people","title":"Offences recorded by the police","unit":"cases a year","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/crim_off_cat/default/table?lang=en","table":"crim_off_cat","age":900,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

@@ -264,4 +264,4 @@
 "2026-10":[45.1,55.7,41.8,94,94.5],
 "2026-11":[26.4,22.4,32.1,40.6,42.8],
 "2026-12":[40.3,88,40.3,135,95.7]},"first":"2026-12-31","log":[],
-"id":"past_rain","page":"today","title":"Rain by month","unit":"mm","source":"Open-Meteo (model)","url":"https://open-meteo.com/en/docs/historical-weather-api","table":"ERA5, precipitation_sum","age":62,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok","note":"A model, used only for months the Department of Meteorology has not published yet."}
+"id":"past_rain","page":"today","title":"Rain by month","unit":"mm","source":"Open-Meteo (model)","url":"https://open-meteo.com/en/docs/historical-weather-api","table":"ERA5, precipitation_sum","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok","note":"A model, used only for months the Department of Meteorology has not published yet."}

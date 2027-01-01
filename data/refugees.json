@@ -45,4 +45,4 @@
 "2024":[45750,27553],
 "2025":[48207,23162],
 "2026-06":[51276,21452]},"first":"2026-12-31","log":[],
-"id":"refugees","page":"world","title":"Refugees and asylum seekers","unit":"people","source":"UN Refugee Agency","url":"https://www.unhcr.org/refugee-statistics/","table":"population/v1","age":740,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok","whole":true}
+"id":"refugees","page":"world","title":"Refugees and asylum seekers","unit":"people","source":"UN Refugee Agency","url":"https://www.unhcr.org/refugee-statistics/","table":"population/v1","age":740,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok","whole":true}

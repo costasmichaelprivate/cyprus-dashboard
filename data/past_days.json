@@ -264,4 +264,4 @@
 "2026-10":[26,26,26.8,25.2,14.8],
 "2026-11":[22.5,22.7,23.2,22.2,11.9],
 "2026-12":[15.8,17.3,17.4,17.3,6]},"first":"2026-12-31","log":[],
-"id":"past_days","page":"today","title":"Average daytime high by month","unit":"°C","source":"Open-Meteo (model)","url":"https://open-meteo.com/en/docs/historical-weather-api","table":"ERA5, temperature_2m_max","age":62,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok","note":"A model, used only for months the Department of Meteorology has not published yet."}
+"id":"past_days","page":"today","title":"Average daytime high by month","unit":"°C","source":"Open-Meteo (model)","url":"https://open-meteo.com/en/docs/historical-weather-api","table":"ERA5, temperature_2m_max","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok","note":"A model, used only for months the Department of Meteorology has not published yet."}

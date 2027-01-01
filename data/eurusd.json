@@ -1461,4 +1461,4 @@
 "2026-12-18":[1.0704],
 "2026-12-24":[1.0695],
 "2026-12-31":[1.0585]},"first":"2026-12-31","log":[],
-"id":"eurusd","page":"money","title":"One euro in US dollars","unit":"$","source":"European Central Bank","url":"https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A","table":"EXR/D.USD.EUR.SP00.A","age":8,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok","whole":true}
+"id":"eurusd","page":"money","title":"One euro in US dollars","unit":"$","source":"European Central Bank","url":"https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A","table":"EXR/D.USD.EUR.SP00.A","age":8,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok","whole":true}

@@ -469,4 +469,4 @@
 "2026-10":[36.5],
 "2026-11":[36],
 "2026-12":[39.4]},"first":"2026-12-31","log":[],
-"id":"dams","page":"energy","title":"Water in the dams by month","unit":"% full","source":"Water Development Department","url":"https://dams.wdd.moa.gov.cy/","table":"api/data","age":62,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok","note":"Since 14 December 2026 the department counts 21 dams, not 18. Past months count the three new ones (Solea, Tamasou, Klirou) where it has readings for them: that adds up to about 1 point to its older totals for 2014 to 2020."}
+"id":"dams","page":"energy","title":"Water in the dams by month","unit":"% full","source":"Water Development Department","url":"https://dams.wdd.moa.gov.cy/","table":"api/data","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok","note":"Since 14 December 2026 the department counts 21 dams, not 18. Past months count the three new ones (Solea, Tamasou, Klirou) where it has readings for them: that adds up to about 1 point to its older totals for 2014 to 2020."}

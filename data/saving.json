@@ -226,4 +226,4 @@
 "2026-08":[1.35],
 "2026-09":[1.62],
 "2026-10":[1.58]},"first":"2026-12-31","log":[],
-"id":"saving","page":"money","title":"Interest on one-year savings","unit":"%","source":"European Central Bank","url":"https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.CY.B.L22.F.R.A.2250.EUR.N","table":"MIR/M.CY.B.L22.F.R.A.2250.EUR.N","age":95,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"saving","page":"money","title":"Interest on one-year savings","unit":"%","source":"European Central Bank","url":"https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.CY.B.L22.F.R.A.2250.EUR.N","table":"MIR/M.CY.B.L22.F.R.A.2250.EUR.N","age":95,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

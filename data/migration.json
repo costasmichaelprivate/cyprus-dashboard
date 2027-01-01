@@ -45,4 +45,4 @@
 "2023":[40761,26979,13782],
 "2024":[40471,26883,13588],
 "2025":[41059,29093,11966]},"first":"2026-12-31","log":[],
-"id":"migration","page":"people","title":"People moving in and out","unit":"a year","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Population__Migration/1840010E.px/","table":"1840010E","age":740,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"migration","page":"people","title":"People moving in and out","unit":"a year","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Population__Migration/1840010E.px/","table":"1840010E","age":740,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

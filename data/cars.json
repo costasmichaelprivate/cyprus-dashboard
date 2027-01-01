@@ -31,4 +31,4 @@
 "2023":[24999,8211,1322,10959],
 "2024":[23157,9832,2220,14405],
 "2025":[22139,9776,2223,18368]},"first":"2026-12-31","log":[],
-"id":"cars","page":"energy","title":"Newly registered vehicles by energy","unit":"vehicles a year","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Services__Road%20Transport%2C%20Motor%20Vehicles%20and%20Road%20Accidents/2230223E.px/","table":"2230223E","age":560,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"cars","page":"energy","title":"Newly registered vehicles by energy","unit":"vehicles a year","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Services__Road%20Transport%2C%20Motor%20Vehicles%20and%20Road%20Accidents/2230223E.px/","table":"2230223E","age":560,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

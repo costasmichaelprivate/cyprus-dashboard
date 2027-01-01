@@ -322,4 +322,4 @@
 "2026-08":[4,11.2],
 "2026-09":[4,11.2],
 "2026-10":[4,null]},"first":"2026-12-31","log":[],
-"id":"jobless","page":"economy","title":"Unemployment","unit":"% of workforce, seasonally adjusted","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en","table":"une_rt_m","age":95,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"jobless","page":"economy","title":"Unemployment","unit":"% of workforce, seasonally adjusted","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en","table":"une_rt_m","age":95,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

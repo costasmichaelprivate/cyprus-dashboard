@@ -168,4 +168,4 @@
 "2026-10":[6.9,6.3,6.8,5.7],
 "2026-11":[6.7,5.9,6.6,5.4],
 "2026-12":[6.4,5.3,6.1,5]},"first":"2026-12-31","log":[],
-"id":"past_dust","page":"today","title":"Fine dust by month (PM2.5)","unit":"µg/m³","source":"Open-Meteo (model)","url":"https://open-meteo.com/en/docs/air-quality-api","table":"CAMS, pm2_5","age":62,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok","note":"A model. Its averages for Nicosia in 2022 to 2024 are about 30% below those of the official measuring stations. Good for the shape over time, not for the exact level."}
+"id":"past_dust","page":"today","title":"Fine dust by month (PM2.5)","unit":"µg/m³","source":"Open-Meteo (model)","url":"https://open-meteo.com/en/docs/air-quality-api","table":"CAMS, pm2_5","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok","note":"A model. Its averages for Nicosia in 2022 to 2024 are about 30% below those of the official measuring stations. Good for the shape over time, not for the exact level."}

@@ -11,4 +11,4 @@
 "2023":[17.4],
 "2024":[17.1],
 "2025":[17.1]},"first":"2026-12-31","log":[],
-"id":"poverty","page":"economy","title":"People at risk of poverty","unit":"% of people","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=en","table":"ilc_peps01n","age":560,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"poverty","page":"economy","title":"People at risk of poverty","unit":"% of people","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=en","table":"ilc_peps01n","age":560,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}

@@ -12,4 +12,4 @@
 "2023":[100,121,118,66,99,91,118,123,79,69,91,104,98,79,77,214,98,87,246,69,109,131,77,82,75,110,91,74],
 "2024":[100,119,116,68,103,91,117,129,79,69,92,103,97,79,76,218,98,87,246,69,108,132,79,83,77,111,91,75],
 "2025":[100,118,114,70,102,92,117,128,81,71,93,102,96,79,75,219,96,87,242,70,108,131,80,82,79,111,91,75]},"first":"2026-12-31","log":[],
-"id":"eu_wealth","page":"world","title":"GDP per person after prices","unit":"EU = 100","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/tec00114/default/table?lang=en","table":"tec00114","age":560,"daily":false,"changed":"2026-12-31","read":"2026-12-31","state":"ok"}
+"id":"eu_wealth","page":"world","title":"GDP per person after prices","unit":"EU = 100","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/tec00114/default/table?lang=en","table":"tec00114","age":560,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
