@@ -91,5 +91,5 @@
 "2026-12-30":[0,null],
 "2026-12-31":[1,1.6],
 "2027-01-01":[0,null],
-"2027-01-02":[0,null]},"first":"2026-12-31","log":[["2027-01-01","2026-12-31","Number: 0 → 1"]],
+"2027-01-02":[1,2.1]},"first":"2026-12-31","log":[["2027-01-01","2026-12-31","Number: 0 → 1"],["2027-01-02","2027-01-02","Number: 0 → 1"]],
 "id":"quakes","page":"today","title":"Earthquakes around Cyprus","unit":"a day","source":"European earthquake centre (EMSC)","url":"https://www.seismicportal.eu/","table":"fdsnws/event","age":3,"daily":false,"changed":"2027-01-02","read":"2027-01-02","state":"ok"}
