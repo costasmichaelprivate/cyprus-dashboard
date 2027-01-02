@@ -31,4 +31,4 @@
 "2023":[37419.85938],
 "2024":[40373.81641],
 "2025":[43879.50781]},"first":"2026-12-31","log":[],
-"id":"income","page":"world","title":"GDP per person","unit":"$","source":"World Bank","url":"https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CY","table":"NY.GDP.PCAP.CD","age":740,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"income","page":"world","title":"GDP per person","unit":"$","source":"World Bank","url":"https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=CY","table":"NY.GDP.PCAP.CD","age":740,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

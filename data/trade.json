@@ -262,4 +262,4 @@
 "2026-08":[1334343,643724],
 "2026-09":[1491294,939807],
 "2026-10":[1602540,747022]},"first":"2026-12-31","log":[],
-"id":"trade","page":"economy","title":"Trade in goods","unit":"€ thousand","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__External%20Trade/1000010E.px/","table":"1000010E","age":80,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"trade","page":"economy","title":"Trade in goods","unit":"€ thousand","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__External%20Trade/1000010E.px/","table":"1000010E","age":80,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

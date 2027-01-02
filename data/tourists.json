@@ -323,4 +323,4 @@
 "2026-09":[580889],
 "2026-10":[508301],
 "2026-11":[214441]},"first":"2026-12-31","log":[],
-"id":"tourists","page":"tourism","title":"Tourist arrivals","unit":"a month","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Tourism__Tourists__Monthly/2021012E.px/","table":"2021012E","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"tourists","page":"tourism","title":"Tourist arrivals","unit":"a month","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Tourism__Tourists__Monthly/2021012E.px/","table":"2021012E","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

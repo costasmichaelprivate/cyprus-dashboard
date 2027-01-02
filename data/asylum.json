@@ -227,4 +227,4 @@
 "2026-09":[210],
 "2026-10":[210],
 "2026-11":[250]},"first":"2026-12-31","log":[],
-"id":"asylum","page":"people","title":"First asylum claims","unit":"a month","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table?lang=en","table":"migr_asyappctzm","age":110,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"asylum","page":"people","title":"First asylum claims","unit":"a month","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table?lang=en","table":"migr_asyappctzm","age":110,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

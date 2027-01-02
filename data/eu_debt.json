@@ -86,4 +86,4 @@
 "2025-Q4":[81.5,80.7,108.1,30,52.3,44.2,62.8,27.2,24,146.2,100.5,88.4,115.7,55.7,74.4,34.8,136.7,39.3,26,46.2,46.3,44.7,59.7,89.2,58.9,35.1,65.1,60.5],
 "2026-Q1":[82.5,82.7,109.4,28.6,51.5,44.1,63.5,26.8,25,143.5,101.4,89.5,117.7,57.8,77.6,37,138.6,42.1,28.6,46.2,45.7,43.8,61.6,90.4,59.7,35,64.1,61.6],
 "2026-Q2":[82.9,83.6,110.2,28.7,48.5,43.8,63.4,27.1,26.1,140.8,101.4,90.2,119.1,56.2,75.6,35.3,139.9,43.8,28.2,48,47,43.7,64.5,92.5,59.4,35.3,64.7,60.6]},"first":"2026-12-31","log":[],
-"id":"eu_debt","page":"world","title":"Public debt","unit":"% of GDP","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=en","table":"gov_10q_ggdebt","age":220,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"eu_debt","page":"world","title":"Public debt","unit":"% of GDP","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=en","table":"gov_10q_ggdebt","age":220,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

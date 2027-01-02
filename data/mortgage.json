@@ -226,4 +226,4 @@
 "2026-08":[3.39],
 "2026-09":[3.32],
 "2026-10":[3.42]},"first":"2026-12-31","log":[],
-"id":"mortgage","page":"homes","title":"Interest on new home loans","unit":"%, fixed and floating rates together","source":"European Central Bank","url":"https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.CY.B.A2C.AM.R.A.2250.EUR.N","table":"MIR/M.CY.B.A2C.AM.R.A.2250.EUR.N","age":95,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"mortgage","page":"homes","title":"Interest on new home loans","unit":"%, fixed and floating rates together","source":"European Central Bank","url":"https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.CY.B.A2C.AM.R.A.2250.EUR.N","table":"MIR/M.CY.B.A2C.AM.R.A.2250.EUR.N","age":95,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

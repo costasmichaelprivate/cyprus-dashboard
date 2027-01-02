@@ -37,4 +37,4 @@
 "2029":[3,2,38.5],
 "2030":[3,2,35.6],
 "2031":[3,2,32.5]},"first":"2026-12-31","log":[],
-"id":"imf","page":"world","title":"International Monetary Fund forecast","unit":"%","source":"International Monetary Fund","url":"https://www.imf.org/external/datamapper/profile/CYP","table":"NGDP_RPCH, PCPIPCH, GGXWDG_NGDP","age":9999,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"imf","page":"world","title":"International Monetary Fund forecast","unit":"%","source":"International Monetary Fund","url":"https://www.imf.org/external/datamapper/profile/CYP","table":"NGDP_RPCH, PCPIPCH, GGXWDG_NGDP","age":9999,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

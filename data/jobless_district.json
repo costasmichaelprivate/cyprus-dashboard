@@ -287,4 +287,4 @@
 "2026-09":[8366,2984,2610,1518,810,444],
 "2026-10":[7790,2695,2458,1327,793,517],
 "2026-11":[11407,2696,2549,1803,1274,3085]},"first":"2026-12-31","log":[],
-"id":"jobless_district","page":"economy","title":"Registered unemployed by district","unit":"people","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Labour%20Market__Registered%20Unemployment__Registered%20Unemployment/0121040E.px/","table":"0121040E","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"jobless_district","page":"economy","title":"Registered unemployed by district","unit":"people","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Labour%20Market__Registered%20Unemployment__Registered%20Unemployment/0121040E.px/","table":"0121040E","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

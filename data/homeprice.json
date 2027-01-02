@@ -83,4 +83,4 @@
 "2026-Q1":[107.12,127.02,95.64,88.35,126.51,101.25,115.59,94.48],
 "2026-Q2":[109.68,128.72,98.04,90.28,128.54,104.04,119.38,102.81],
 "2026-Q3":[112.37,131.31,100.06,91.64,131.01,106.49,126.44,104.76]},"first":"2026-12-31","log":[],
-"id":"homeprice","page":"homes","title":"Home prices","unit":"index, 2010 Q1 = 100","source":"Central Bank of Cyprus","url":"https://www.centralbank.cy/en/publications/residential-property-price-indices","table":"Data_RPPI","age":190,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"homeprice","page":"homes","title":"Home prices","unit":"index, 2010 Q1 = 100","source":"Central Bank of Cyprus","url":"https://www.centralbank.cy/en/publications/residential-property-price-indices","table":"Data_RPPI","age":190,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

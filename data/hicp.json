@@ -311,4 +311,4 @@
 "2026-09":[5.2,3.8],
 "2026-10":[5.4,4],
 "2026-11":[4.6,3.7]},"first":"2026-12-31","log":[],
-"id":"hicp","page":"economy","title":"Inflation, EU measure","unit":"% on a year earlier","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en","table":"prc_hicp_minr","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"hicp","page":"economy","title":"Inflation, EU measure","unit":"% on a year earlier","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en","table":"prc_hicp_minr","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

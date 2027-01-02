@@ -21,4 +21,4 @@
 "2023":[1.7],
 "2024":[4],
 "2025":[3.6]},"first":"2026-12-31","log":[],
-"id":"balance","page":"economy","title":"Government surplus or deficit","unit":"% of GDP","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en","table":"gov_10dd_edpt1","age":480,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"balance","page":"economy","title":"Government surplus or deficit","unit":"% of GDP","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en","table":"gov_10dd_edpt1","age":480,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

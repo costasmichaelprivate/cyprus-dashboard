@@ -263,5 +263,6 @@
 "2026-09":[22.2,22.8,22,22.1,12.5],
 "2026-10":[17.1,17,18.3,17.4,6.8],
 "2026-11":[14.1,14.3,14.8,14.9,4.5],
-"2026-12":[8.9,9.5,9.9,10.1,-0.6]},"first":"2026-12-31","log":[["2027-01-01","2026-12","Nicosia: 9 → 8.9"],["2027-01-01","2026-12","Larnaca: 10 → 9.9"],["2027-01-01","2026-12","Paphos: 10.2 → 10.1"],["2027-01-01","2026-12","Troodos: -0.5 → -0.6"]],
-"id":"past_nights","page":"today","title":"Average night low by month","unit":"°C","source":"Open-Meteo (model)","url":"https://open-meteo.com/en/docs/historical-weather-api","table":"ERA5, temperature_2m_min","age":62,"daily":false,"changed":"2027-01-01","read":"2027-01-01","state":"ok","note":"A model, used only for months the Department of Meteorology has not published yet."}
+"2026-12":[8.9,9.5,9.9,10.1,-0.6],
+"2027-01":[8.5,7.5,6.7,9,-1]},"first":"2026-12-31","log":[["2027-01-01","2026-12","Nicosia: 9 → 8.9"],["2027-01-01","2026-12","Larnaca: 10 → 9.9"],["2027-01-01","2026-12","Paphos: 10.2 → 10.1"],["2027-01-01","2026-12","Troodos: -0.5 → -0.6"]],
+"id":"past_nights","page":"today","title":"Average night low by month","unit":"°C","source":"Open-Meteo (model)","url":"https://open-meteo.com/en/docs/historical-weather-api","table":"ERA5, temperature_2m_min","age":62,"daily":false,"changed":"2027-01-02","read":"2027-01-02","state":"ok","note":"A model, used only for months the Department of Meteorology has not published yet."}

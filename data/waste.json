@@ -30,4 +30,4 @@
 "2023":[633.29,388.83,82.34],
 "2024":[669.06,444.26,80.91],
 "2025":[675.55,459.78,86.06]},"first":"2026-12-31","log":[],
-"id":"waste","page":"energy","title":"Household waste","unit":"thousand tonnes","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Environment/1700010E.px/","table":"1700010E","age":800,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"waste","page":"energy","title":"Household waste","unit":"thousand tonnes","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Environment/1700010E.px/","table":"1700010E","age":800,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

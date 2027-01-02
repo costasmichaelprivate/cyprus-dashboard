@@ -86,4 +86,4 @@
 "2025-Q4":[52.3],
 "2026-Q1":[51.5],
 "2026-Q2":[48.5]},"first":"2026-12-31","log":[],
-"id":"debt","page":"economy","title":"Public debt","unit":"% of GDP","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=en","table":"gov_10q_ggdebt","age":220,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"debt","page":"economy","title":"Public debt","unit":"% of GDP","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=en","table":"gov_10q_ggdebt","age":220,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

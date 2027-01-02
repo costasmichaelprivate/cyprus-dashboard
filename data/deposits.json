@@ -251,4 +251,4 @@
 "2026-09":[30753],
 "2026-10":[30932],
 "2026-11":[30852]},"first":"2026-12-31","log":[],
-"id":"deposits","page":"money","title":"Household bank deposits","unit":"€ million","source":"European Central Bank","url":"https://data.ecb.europa.eu/data/datasets/BSI/BSI.M.CY.N.A.L20.A.1.U6.2250.Z01.E","table":"BSI/M.CY.N.A.L20.A.1.U6.2250.Z01.E","age":65,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"deposits","page":"money","title":"Household bank deposits","unit":"€ million","source":"European Central Bank","url":"https://data.ecb.europa.eu/data/datasets/BSI/BSI.M.CY.N.A.L20.A.1.U6.2250.Z01.E","table":"BSI/M.CY.N.A.L20.A.1.U6.2250.Z01.E","age":65,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

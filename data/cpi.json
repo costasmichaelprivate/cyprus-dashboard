@@ -83,4 +83,4 @@
 "2026-09":[3.7],
 "2026-10":[4.4],
 "2026-11":[4.8]},"first":"2026-12-31","log":[],
-"id":"cpi","page":"economy","title":"Inflation, national measure","unit":"% on a year earlier","source":"Statistical Service of Cyprus (change worked out here)","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Price%20Indices__Consumer%20Price%20Index/0410055E.px/","table":"0410055E","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"cpi","page":"economy","title":"Inflation, national measure","unit":"% on a year earlier","source":"Statistical Service of Cyprus (change worked out here)","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Price%20Indices__Consumer%20Price%20Index/0410055E.px/","table":"0410055E","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

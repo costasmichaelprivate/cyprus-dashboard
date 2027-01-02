@@ -34,4 +34,4 @@
 "2023":[966.4,364.3,275.1,162.8,106.6,57.6],
 "2024":[983,369.4,280.3,165.5,108.9,58.9],
 "2025":[997.4,373.8,284.7,167.8,110.9,60.2]},"first":"2026-12-31","log":[],
-"id":"pop_district","page":"people","title":"Population by district","unit":"thousand","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Population__Population/1820055E.px/","table":"1820055E","age":740,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"pop_district","page":"people","title":"Population by district","unit":"thousand","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Population__Population/1820055E.px/","table":"1820055E","age":740,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

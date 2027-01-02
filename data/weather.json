@@ -1,5 +1,6 @@
 {"names":["Nicosia","Limassol","Larnaca","Paphos","Troodos","Polis","Cape Greco","Kato Pyrgos"],
 "pts":{
 "2026-12-31":[7.7,8.7,8.7,9.5,4.6,9.8,7.7,9.7],
-"2027-01-01":[10.2,13,12.6,12.3,1.8,13.3,9.8,14.3]},"first":"2026-12-31","log":[],
-"id":"weather","page":"today","title":"Air temperature","unit":"°C","source":"Department of Meteorology","url":"https://www.dom.org.cy/","table":"CyDoM.xml","age":3,"daily":true,"changed":"2027-01-01","read":"2027-01-01","state":"ok","time":"21:50"}
+"2027-01-01":[10.2,13,12.6,12.3,1.8,13.3,9.8,14.3],
+"2027-01-02":[6,12.1,10.8,11.4,5.7,12.1,10.9,10.5]},"first":"2026-12-31","log":[],
+"id":"weather","page":"today","title":"Air temperature","unit":"°C","source":"Department of Meteorology","url":"https://www.dom.org.cy/","table":"CyDoM.xml","age":3,"daily":true,"changed":"2027-01-02","read":"2027-01-02","state":"ok","time":"06:50"}

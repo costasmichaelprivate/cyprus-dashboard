@@ -215,4 +215,4 @@
 "2026-09":[5326],
 "2026-10":[4734],
 "2026-11":[4497]},"first":"2026-12-31","log":[],
-"id":"newcars","page":"money","title":"New vehicle registrations","unit":"a month","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Services__Road%20Transport%2C%20Motor%20Vehicles%20and%20Road%20Accidents/2230020E.px/","table":"2230020E","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"newcars","page":"money","title":"New vehicle registrations","unit":"a month","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Services__Road%20Transport%2C%20Motor%20Vehicles%20and%20Road%20Accidents/2230020E.px/","table":"2230020E","age":62,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

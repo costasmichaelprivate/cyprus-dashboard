@@ -22,4 +22,4 @@
 "2023":[20.213],
 "2024":[20.844],
 "2025":[21.998]},"first":"2026-12-31","log":[],
-"id":"renew","page":"energy","title":"Energy from renewables","unit":"% of all energy","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table?lang=en","table":"nrg_ind_ren","age":560,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"renew","page":"energy","title":"Energy from renewables","unit":"% of all energy","source":"Eurostat","url":"https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table?lang=en","table":"nrg_ind_ren","age":560,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}

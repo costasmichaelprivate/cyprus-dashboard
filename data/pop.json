@@ -619,4 +619,4 @@
 "2025-10":[996.2],
 "2025-11":[996.6],
 "2025-12":[997.4]},"first":"2026-12-31","log":[],
-"id":"pop","page":"people","title":"Population at the end of the month","unit":"thousand","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Population__Population/1820020E.px/","table":"1820020E","age":500,"daily":false,"changed":"2026-12-31","read":"2027-01-01","state":"ok"}
+"id":"pop","page":"people","title":"Population at the end of the month","unit":"thousand","source":"Statistical Service of Cyprus","url":"https://cystatdb.cystat.gov.cy/pxweb/en/8.CYSTAT-DB/8.CYSTAT-DB__Population__Population/1820020E.px/","table":"1820020E","age":500,"daily":false,"changed":"2026-12-31","read":"2027-01-02","state":"ok"}
